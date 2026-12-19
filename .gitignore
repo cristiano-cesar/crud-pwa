@@ -1,0 +1,39 @@
+﻿# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Dependências
+node_modules/
+**/node_modules/
+
+# Expo
+.expo/
+web-build/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+
+# Arquivos com senhas e credenciais
+Senha.txt
+**/Senha.txt
+# Proteção de arquivos de ambiente
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+
+# Cópias de arquivos de ambiente
+**/.env*
+
+frontend/frontend-git-backup/
